@@ -1,0 +1,92 @@
+/**
+ * 旅伴 · 通用 SCSS 混入
+ */
+
+@mixin card($padding: 28rpx, $radius: $radius-lg) {
+  background: $color-surface;
+  border-radius: $radius;
+  padding: $padding;
+  box-shadow: $shadow-card;
+}
+
+@mixin ellipsis($lines: 1) {
+  overflow: hidden;
+  @if $lines == 1 {
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  } @else {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: $lines;
+    word-break: break-all;
+  }
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin gradient-brand {
+  background: var(--brand-gradient, linear-gradient(135deg, #f89b70 0%, #e8603c 55%, #d14a2a 100%));
+}
+
+@mixin text-on-brand {
+  color: #fff;
+}
+
+@mixin safe-bottom($extra: 0rpx) {
+  padding-bottom: calc(#{$extra} + constant(safe-area-inset-bottom));
+  padding-bottom: calc(#{$extra} + env(safe-area-inset-bottom));
+}
+
+@mixin hairline($position: bottom, $color: $color-line) {
+  position: relative;
+
+  &::after {
+    content: '';
+    position: absolute;
+    background: $color;
+    pointer-events: none;
+
+    @if $position == bottom {
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 1px;
+      transform: scaleY(0.5);
+    } @else if $position == top {
+      left: 0;
+      right: 0;
+      top: 0;
+      height: 1px;
+      transform: scaleY(0.5);
+    } @else if $position == left {
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 1px;
+      transform: scaleX(0.5);
+    }
+  }
+}
+
+@mixin press {
+  transition: transform 0.16s ease, opacity 0.16s ease;
+
+  &:active {
+    opacity: 0.86;
+    transform: scale(0.985);
+  }
+}
+
+@mixin status-bar {
+  padding-top: var(--status-bar-height);
+}

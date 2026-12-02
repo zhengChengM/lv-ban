@@ -1,0 +1,7 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+SQLAlchemy==2.0.36
+PyJWT==2.10.1
+python-multipart==0.0.20
+# 切换到 MySQL 时需要；只用 SQLite 时该依赖不参与任何逻辑
+pymysql==1.1.1

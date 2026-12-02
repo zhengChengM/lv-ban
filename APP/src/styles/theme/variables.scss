@@ -1,0 +1,66 @@
+/**
+ * 旅伴 · 主题 SCSS 变量
+ * 与 styles/theme/tokens.js 保持同步；品牌色请优先使用 var(--brand-*)，以支持换肤。
+ */
+
+// 品牌色（默认暖阳珊瑚，作为 CSS 变量缺失时的兜底）
+$brand-primary: #e8603c;
+$brand-deep: #c64a2a;
+$brand-soft: #fdeee8;
+$brand-tint: #f8d5c7;
+
+// 中性色
+$color-ink: #24201b;
+$color-ink-2: #4b453d;
+$color-muted: #8c847a;
+$color-faint: #b7afa4;
+$color-line: #eee8e0;
+$color-line-strong: #e2d9ce;
+$color-bg: #f7f3ed;
+$color-surface: #ffffff;
+$color-surface-alt: #fbf7f1;
+$color-overlay: rgba(28, 23, 18, 0.48);
+
+// 语义色
+$color-gold: #dfa54c;
+$color-success: #2f9e6b;
+$color-warning: #d99a2b;
+$color-danger: #d6453d;
+$color-info: #3b7c89;
+
+// 字号
+$font-display: 64rpx;
+$font-h1: 44rpx;
+$font-h2: 36rpx;
+$font-h3: 32rpx;
+$font-body: 28rpx;
+$font-sm: 24rpx;
+$font-xs: 22rpx;
+$font-micro: 20rpx;
+
+// 圆角
+$radius-xs: 8rpx;
+$radius-sm: 12rpx;
+$radius-md: 20rpx;
+$radius-lg: 28rpx;
+$radius-xl: 36rpx;
+$radius-pill: 999rpx;
+
+// 间距
+$space-xxs: 8rpx;
+$space-xs: 12rpx;
+$space-sm: 16rpx;
+$space-md: 24rpx;
+$space-lg: 32rpx;
+$space-xl: 40rpx;
+$space-xxl: 56rpx;
+
+// 阴影
+$shadow-card: 0 12rpx 36rpx rgba(72, 52, 34, 0.06);
+$shadow-card-hover: 0 16rpx 44rpx rgba(72, 52, 34, 0.1);
+$shadow-navbar: 0 8rpx 24rpx rgba(72, 52, 34, 0.05);
+
+// 布局
+$page-padding: 32rpx;
+$nav-height: 88rpx;
+$tabbar-height: 104rpx;
